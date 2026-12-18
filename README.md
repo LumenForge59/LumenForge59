@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hello world, I'm LumenForge59 ⌨️
 
-<!--
-**LumenForge59/LumenForge59** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Build engineer. Shipping things that work.
 
-Here are some ideas to get you started:
+> Hello! Working on open source · Lua
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Toolbox:** HTML & CSS, JavaScript & Node.js, Python & Flask, Zig, SQL
+
+### Spoken languages
+
+- Native Ukrainian, learning Croatian
+
+### Curious about
+
+- developer tooling
+- distributed systems
+
+### A few things about me
+
+- 📍 Based in Paris France
+- 💬 Ask me about Linux
+- 🌱 Learning Malay and German
+- 🗣️ Learning Polish
+
+### What I'm up to
+
+- 🧪 Exploring Python
+- 🔨 Building a side project that keeps growing
+- 📚 Learning TypeScript and R
+
+_Feel free to reach out if something here resonates._
